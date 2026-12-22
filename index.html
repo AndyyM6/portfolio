@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andrew Mills</title>
+    <link rel="icon" type="images/x-icon" href="images/icon.png">
+    <link rel="stylesheet" href="https://use.typekit.net/qnj2vbo.css">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="home-btn" data-face="0">
+            <img id="logo" src="images/logo.png" alt="Home">
+        </a>
+        <button id="menu-btn" aria-expanded="false" aria-controls="menu">[ MENU ]</button>
+
+        <nav id="menu" aria-label="Main menu">
+            <ul>
+                <li><a href="#home" data-face="0">//home</a></li>
+                <li><a href="#about" data-face="1">//about</a></li>
+                <li><a href="#projects" data-face="2">//projects</a></li>
+                <li><a href="#contact" data-face="3">//contact</a></li>
+            </ul>
+            <div class="menu-social">
+                <span>[ SOCIAL MEDIA ]</span>
+                <a href="https://github.com/andyym6">GH</a>
+                <a href="https://www.instagram.com/andrew.mills.designs?avpt=c3Vseno2eTIzbTVp">IG</a>
+            </div>
+        </nav>
+    </header>
+    <div id="page-marker" aria-hidden="true">01</div>
+    <section class="stage">
+        <div class="sticky">
+            <section class="cube-container">
+                <article id="cube">
+                    <div class="face front" id="home">
+                        <div class="page">
+                            <img class="lines" src="images/lines.png" alt="">
+                            <header>
+                                <h1>
+                                    ANDREW
+                                    <br>MILLS
+                                </h1>
+                                <h2>
+                                    FULL STACK
+                                    <br>DEVELOPER
+                                </h2>
+                                <p>
+                                    Providing interactive and intuitive designs
+                                    <br>through creative programming
+                                </p>
+                            </header>
+                            <canvas id="glCanvas" width="90" height="90"></canvas>
+                        </div>
+                    </div>
+                    <div class="face top" id="about">
+                        <div class="page">
+                            <h3>About</h3>
+                            <p></p>
+                        </div>
+                    </div>
+                    <div class="face back" id="projects">
+                        <div class="page">
+                            <h3>Projects</h3>
+                            <section class="prism-scene">
+                                <div class="prism-wrap">
+                                    <article id="prism" class="prism">
+                                        <div class="slide">
+                                            <img src="images/barber.png" alt="Home page of Barber and Co design">
+                                            <div class="caption">
+                                                <h4>barber & co.</h4>
+                                                <p>Short description of the project goes here.</p>
+                                                <a href="https://dtc-wsuv.org/amills26/barberco/"
+                                                    class="btn btn-outline" target="_blank" rel="noopener">barber &
+                                                    co</a>
+                                            </div>
+                                        </div>
+                                        <div class="slide">
+                                            <img src="images/ralph.png" alt="Ralph the Wizard game start screen">
+                                            <div class="caption">
+                                                <h4>ralph the wizard</h4>
+                                                <p>Short description of the project goes here.</p>
+                                                <a href="https://dtc-wsuv.org/amills26/ralph/" class="btn btn-outline"
+                                                    target="_blank" rel="noopener">ralph the wizard</a>
+                                            </div>
+                                        </div>
+                                        <div class="slide">
+                                            <img src="https://picsum.photos/id/1013/700/450" alt="Mountain river">
+                                            <div class="caption">
+                                                <h4>ember</h4>
+                                                <p>Short description of the project goes here.</p>
+                                                <a href="https://github.com/andyym6" class="btn btn-outline"
+                                                    target="_blank" rel="noopener">github</a>
+                                            </div>
+                                        </div>
+                                    </article>
+                                    <div class="controls">
+                                        <button id="prevBtn" aria-label="Previous project">
+                                            <span aria-hidden="true">&#8689;</span>
+                                        </button>
+                                        <button id="nextBtn" aria-label="Next project">
+                                            <span aria-hidden="true">&#8690;</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </section>
+                            <div class="controls">
+                                <button id="prevBtn" aria-label="Previous section">
+                                    <img src="images/left.png" alt="previous button">
+                                </button>
+                                <button id="nextBtn" aria-label="Next section">
+                                    <img src="images/right.png" alt="next button">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="face bottom" id="contact">
+                        <div class="page">
+                            <h3>Contact</h3>
+                            <article class="contact">
+                                <div class="portrait">
+                                    <img src="images/portrait.jpg" alt="portrait">
+                                </div>
+                                <div class="contactinfo">
+                                    <a href="mailto:millsandrew96@gmail.com" id="talk" class="btn btn-solid">let's
+                                        talk</a>
+                                    <a href="https://github.com/andyym6" class="btn btn-outline" target="_blank"
+                                        rel="noopener">github</a>
+                                    <a href="https://www.instagram.com/andrew.mills.designs?avpt=c3Vseno2eTIzbTVp"
+                                        class="btn btn-outline" target="_blank" rel="noopener">instagram</a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </article>
+            </section>
+        </div>
+    </section>
+    <div class="ticker">
+        <div class="ticker-track">
+            <span>✦ FULL STACK DEVELOPER ✦ CREATIVE PROGRAMMING ✦ LET'S TALK ✦&nbsp;</span>
+            <span aria-hidden="true">✦ FULL STACK DEVELOPER ✦ CREATIVE PROGRAMMING ✦ LET'S TALK ✦&nbsp;</span>
+        </div>
+    </div>
+    <script src="js/util.js"></script>
+    <script src="js/slider.js"></script>
+    <script type="module" src="js/shader.js"></script>
+</body>
+
+</html>
