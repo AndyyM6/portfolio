@@ -655,9 +655,9 @@ canvas { display: block; width: 100%; height: 100%; }
     padding: 10px 0;
     background: var(--dark);
     color: var(--light);
-    font-family: "bitcount-mono-double-square", sans-serif;
-    font-weight: 400;
+    font-family: hillman-mn, sans-serif;
     font-style: normal;
+    font-weight: 400;
     font-size: 1.5rem;
     white-space: nowrap;
     text-transform: uppercase;
@@ -802,4 +802,94 @@ canvas { display: block; width: 100%; height: 100%; }
         font-size: 1em;
         line-height: 1.55;
     }
+}
+
+/* ---- project details: a second cube on the side of the first ---- */
+#cube-turn {
+    --turn: 50vw;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transform: translateZ(calc(var(--turn) * -1)) rotateY(0deg) translateZ(var(--turn));
+    transition: transform .9s cubic-bezier(.76, 0, .24, 1);
+}
+#cube-turn.open { transform: translateZ(calc(var(--turn) * -1)) rotateY(-90deg) translateZ(var(--turn)); }
+
+/* !important outranks the scroll animation, holding the main cube on projects */
+#cube.frozen { transform: translateZ(calc(var(--half) * -1)) rotateX(-180deg) !important; }
+
+#detail {
+    position: absolute;
+    inset: 0;
+    transform-style: preserve-3d;
+    transform: translateZ(calc(var(--turn) * -1)) rotateY(90deg) translateZ(var(--turn));
+    visibility: hidden;
+    transition: visibility 0s .9s;
+}
+#cube-turn.open #detail { visibility: visible; transition-delay: 0s; }
+.detail-cube {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transform: translateZ(calc(var(--half) * -1)) rotateX(var(--spin, 0deg));
+}
+
+/* each panel fits the screen, so scrolling only ever turns the cube */
+.detail-face .page { padding: 90px 48px 72px 24px; align-items: center; gap: 16px; }
+.detail-face .btn { flex-shrink: 0; width: fit-content; padding: 8px 16px; }
+.detail-page {
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    max-width: 42rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+.detail-page h4 {
+    font-family: hillman-mn, sans-serif;
+    font-size: clamp(2rem, min(8vw, 8dvh), 5rem);
+    line-height: 1;
+    text-transform: uppercase;
+}
+.face .detail-page img {
+    flex: 1 1 0;
+    min-height: 0;          /* the image gives up space first */
+    width: 100%;
+    object-fit: contain;
+    object-position: left;
+}
+.face .detail-page p {
+    font-size: clamp(.85rem, min(1.6vw, 2.2dvh), 1.25rem);
+    line-height: 1.4;
+}
+@media (min-width: 768px) {
+    .detail-face .page { padding-top: 140px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    #cube-turn { transition-duration: .01s; }
+    #detail { transition-delay: .01s; }
+}
+
+/* once the sideways turn finishes, hide the main cube so it can't peek
+   through while the project panels rotate (it reappears at once on close) */
+#cube-turn.open #cube {
+    visibility: hidden;
+    transition: visibility 0s .9s;
+}
+@media (prefers-reduced-motion: reduce) {
+    #cube-turn.open #cube { transition-delay: .01s; }
+}
+
+.detail-face .spells {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 24px;
+    width: 100%;
+    font-family: "ibm-plex-mono", sans-serif;
+    font-size: clamp(.8rem, min(1.6vw, 2.2dvh), 1.1rem);
+    line-height: 1.3;
 }

@@ -36,116 +36,231 @@
     <section class="stage">
         <div class="sticky">
             <section class="cube-container">
-                <article id="cube">
-                    <div class="face front" id="home">
-                        <div class="page">
-                            <img class="lines" src="images/lines.png" alt="">
-                            <header>
-                                <h1>
-                                    andrew
-                                    <br>mills
-                                </h1>
-                                <h2>
-                                    full stack
-                                    <br>developer
-                                </h2>
-                                <p>
-                                    Providing interactive and intuitive designs
-                                    <br>through creative programming
-                                </p>
-                            </header>
-                            <canvas id="glCanvas" width="90" height="90"></canvas>
-                        </div>
-                    </div>
-                    <div class="face top" id="about">
-                        <div class="page">
-                            <h3>about</h3>
-                            <div class="about-copy">
-                                <p class="lead">a full stack developer with a designer's eye</p>
-                                <p>developing sites that are interactive, intuitive and a little unexpected. i
-                                    learn
-                                    the rules of design so i know when to break them.</p>
-                                <p>to me, good design looks sharp, flows smoothly and keeps its identity wherever it
-                                    lives on the web. the goal is always the same: function combined with unmatched
-                                    style.</p>
+                <div id="cube-turn">
+                    <article id="cube">
+                        <div class="face front" id="home">
+                            <div class="page">
+                                <img class="lines" src="images/lines.png" alt="">
+                                <header>
+                                    <h1>
+                                        andrew
+                                        <br>mills
+                                    </h1>
+                                    <h2>
+                                        full stack
+                                        <br>developer
+                                    </h2>
+                                    <p>
+                                        Providing interactive and intuitive designs
+                                        <br>through creative programming
+                                    </p>
+                                </header>
+                                <canvas id="glCanvas" width="90" height="90"></canvas>
                             </div>
-                            <a href="files/resume.pdf" class="btn btn-outline" target="_blank" rel="noopener">resume</a>
                         </div>
-                    </div>
-                    <div class="face back" id="projects">
-                        <div class="page">
-                            <h3>projects</h3>
-                            <section class="prism-scene">
-                                <div class="prism-wrap">
-                                    <article id="prism" class="prism">
-                                        <div class="slide">
-                                            <img src="images/barber.png" alt="Home page of Barber and Co design">
-                                            <div class="caption">
-                                                <h4>barber & co.</h4>
-                                                <p>Short description of the project goes here.</p>
-                                                <a href="https://dtc-wsuv.org/amills26/barberco/"
-                                                    class="btn btn-outline" target="_blank" rel="noopener">barber &
-                                                    co</a>
+                        <div class="face top" id="about">
+                            <div class="page">
+                                <h3>about</h3>
+                                <div class="about-copy">
+                                    <p class="lead">a full stack developer with a designer's eye</p>
+                                    <p>developing sites that are interactive, intuitive and a little unexpected. i
+                                        learn
+                                        the rules of design so i know when to break them.</p>
+                                    <p>to me, good design looks sharp, flows smoothly and keeps its identity wherever it
+                                        lives on the web. the goal is always the same: function combined with unmatched
+                                        style.</p>
+                                </div>
+                                <a href="files/resume.pdf" class="btn btn-outline" target="_blank"
+                                    rel="noopener">resume</a>
+                            </div>
+                        </div>
+                        <div class="face back" id="projects">
+                            <div class="page">
+                                <h3>projects</h3>
+                                <section class="prism-scene">
+                                    <div class="prism-wrap">
+                                        <article id="prism" class="prism">
+                                            <div class="slide">
+                                                <img src="images/barber.png" alt="Home page of Barber and Co design">
+                                                <div class="caption">
+                                                    <h4>barber & co.</h4>
+                                                    <p>Short description of the project goes here.</p>
+                                                    <button type="button" class="btn btn-outline"
+                                                        data-project="0">details</button>
+                                                </div>
                                             </div>
-                                        </div>
-                                        <div class="slide">
-                                            <img src="images/ralph.png" alt="Ralph the Wizard game start screen">
-                                            <div class="caption">
-                                                <h4>ralph the wizard</h4>
-                                                <p>Short description of the project goes here.</p>
-                                                <a href="https://dtc-wsuv.org/amills26/ralph/" class="btn btn-outline"
-                                                    target="_blank" rel="noopener">ralph the wizard</a>
+                                            <div class="slide">
+                                                <img src="images/ralph.png" alt="Ralph the Wizard game start screen">
+                                                <div class="caption">
+                                                    <h4>ralph the wizard</h4>
+                                                    <p>Short description of the project goes here.</p>
+                                                    <button type="button" class="btn btn-outline"
+                                                        data-project="1">details</button>
+                                                </div>
                                             </div>
-                                        </div>
-                                        <div class="slide">
-                                            <img src="https://picsum.photos/id/1013/700/450" alt="Mountain river">
-                                            <div class="caption">
-                                                <h4>ember</h4>
-                                                <p>Short description of the project goes here.</p>
-                                                <a href="https://github.com/andyym6" class="btn btn-outline"
-                                                    target="_blank" rel="noopener">github</a>
+                                            <div class="slide">
+                                                <img src="https://picsum.photos/id/1013/700/450" alt="Mountain river">
+                                                <div class="caption">
+                                                    <h4>ember</h4>
+                                                    <p>Short description of the project goes here.</p>
+                                                    <button type="button" class="btn btn-outline"
+                                                        data-project="2">details</button>
+                                                </div>
                                             </div>
+                                        </article>
+                                        <div class="controls">
+                                            <button id="prevBtn" aria-label="Previous project">
+                                                <span aria-hidden="true">&#8689;</span>
+                                            </button>
+                                            <button id="nextBtn" aria-label="Next project">
+                                                <span aria-hidden="true">&#8690;</span>
+                                            </button>
                                         </div>
-                                    </article>
-                                    <div class="controls">
-                                        <button id="prevBtn" aria-label="Previous project">
-                                            <span aria-hidden="true">&#8689;</span>
-                                        </button>
-                                        <button id="nextBtn" aria-label="Next project">
-                                            <span aria-hidden="true">&#8690;</span>
-                                        </button>
                                     </div>
+                                </section>
+                                <div class="controls">
+                                    <button id="prevBtn" aria-label="Previous section">
+                                        <img src="images/left.png" alt="previous button">
+                                    </button>
+                                    <button id="nextBtn" aria-label="Next section">
+                                        <img src="images/right.png" alt="next button">
+                                    </button>
                                 </div>
-                            </section>
-                            <div class="controls">
-                                <button id="prevBtn" aria-label="Previous section">
-                                    <img src="images/left.png" alt="previous button">
-                                </button>
-                                <button id="nextBtn" aria-label="Next section">
-                                    <img src="images/right.png" alt="next button">
-                                </button>
+                            </div>
+                        </div>
+                        <div class="face bottom" id="contact">
+                            <div class="page">
+                                <h3>Contact</h3>
+                                <article class="contact">
+                                    <div class="portrait">
+                                        <img src="images/portrait.jpg" alt="portrait">
+                                    </div>
+                                    <div class="contactinfo">
+                                        <a href="mailto:millsandrew96@gmail.com" id="talk" class="btn btn-solid">let's
+                                            talk</a>
+                                        <a href="https://github.com/andyym6" class="btn btn-outline" target="_blank"
+                                            rel="noopener">github</a>
+                                        <a href="https://www.instagram.com/andrew.mills.designs?avpt=c3Vseno2etizbtVp"
+                                            class="btn btn-outline" target="_blank" rel="noopener">instagram</a>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                    </article>
+                    <div id="detail" inert>
+                        <div class="detail-cube" data-cube="0" aria-label="barber &amp; co." role="group" hidden>
+                            <div class="face front detail-face">
+                                <div class="page">
+                                    <button type="button" class="btn btn-outline detail-back">back to projects</button>
+                                    <article class="detail-page">
+                                        <h4>barber &amp; co.</h4>
+                                        <img src="images/barber.png" alt="Home page of Barber and Co design">
+                                        <p>A freelance website for a jeweler, designed to drop into the web shop of the
+                                            client’s choice.</p>
+                                    </article>
+                                </div>
+                            </div>
+                            <div class="face top detail-face">
+                                <div class="page">
+                                    <button type="button" class="btn btn-outline detail-back">back to projects</button>
+                                    <article class="detail-page">
+                                        <h4>design</h4>
+                                        <p>I established the design guide and built the site mobile first.</p>
+                                        <p>Natural flowing shapes meet a geometric design, like the products offered.
+                                            The layout flows smoothly between screen sizes.</p>
+                                    </article>
+                                </div>
+                            </div>
+                            <div class="face back detail-face">
+                                <div class="page">
+                                    <button type="button" class="btn btn-outline detail-back">back to projects</button>
+                                    <article class="detail-page">
+                                        <h4>build</h4>
+                                        <p>The splash page reuses the architecture of my WebGL2 graphics engine.</p>
+                                        <p>I rewrote the fragment shader as a fluid simulator to make the focal point.
+                                        </p><a href="https://dtc-wsuv.org/amills26/barberco/" class="btn btn-solid"
+                                            target="_blank" rel="noopener">visit site</a>
+                                    </article>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="detail-cube" data-cube="1" aria-label="ralph the wizard" role="group" hidden>
+                            <div class="face front detail-face">
+                                <div class="page">
+                                    <button type="button" class="btn btn-outline detail-back">back to projects</button>
+                                    <article class="detail-page">
+                                        <h4>ralph the wizard</h4>
+                                        <img src="images/ralph.png" alt="Ralph the Wizard game start screen">
+                                        <p>A browser game starring a wizard named Ralph.</p>
+                                    </article>
+                                </div>
+                            </div>
+                            <div class="face top detail-face">
+                                <div class="page">
+                                    <button type="button" class="btn btn-outline detail-back">back to projects</button>
+                                    <article class="detail-page">
+                                        <h4>controls</h4>
+                                        <p>Move with WASD or the arrow keys.</p>
+                                        <p>Press Enter to interact and Escape to pause.</p>
+                                        <p>Items: elixir, potion and cure.</p>
+                                    </article>
+                                </div>
+                            </div>
+                            <div class="face back detail-face">
+                                <div class="page">
+                                    <button type="button" class="btn btn-outline detail-back">back to projects</button>
+                                    <article class="detail-page">
+                                        <h4>spells</h4>
+                                        <ul class="spells">
+                                            <li>EEE Sun Strike</li>
+                                            <li>WWW EMP</li>
+                                            <li>QQQ Cold Snap</li>
+                                            <li>EEQ Forge Spirit</li>
+                                            <li>WWQ Tornado</li>
+                                            <li>QQE Ice Wall</li>
+                                            <li>WQQ Ghost Walk</li>
+                                            <li>EWW Alacrity</li>
+                                            <li>WEE Chaos Meteor</li>
+                                            <li>QWE Deafening Blast</li>
+                                        </ul><a href="https://dtc-wsuv.org/amills26/ralph/" class="btn btn-solid"
+                                            target="_blank" rel="noopener">play the game</a>
+                                    </article>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="detail-cube" data-cube="2" aria-label="ember" role="group" hidden>
+                            <div class="face front detail-face">
+                                <div class="page">
+                                    <button type="button" class="btn btn-outline detail-back">back to projects</button>
+                                    <article class="detail-page">
+                                        <h4>ember</h4>
+                                        <img src="https://picsum.photos/id/1013/700/450" alt="Mountain river">
+                                        <p>Project details go here.</p>
+                                    </article>
+                                </div>
+                            </div>
+                            <div class="face top detail-face">
+                                <div class="page">
+                                    <button type="button" class="btn btn-outline detail-back">back to projects</button>
+                                    <article class="detail-page">
+                                        <h4>design</h4>
+                                        <p>Project details go here.</p>
+                                    </article>
+                                </div>
+                            </div>
+                            <div class="face back detail-face">
+                                <div class="page">
+                                    <button type="button" class="btn btn-outline detail-back">back to projects</button>
+                                    <article class="detail-page">
+                                        <h4>build</h4>
+                                        <p>Project details go here.</p><a href="https://github.com/andyym6"
+                                            class="btn btn-solid" target="_blank" rel="noopener">github</a>
+                                    </article>
+                                </div>
                             </div>
                         </div>
                     </div>
-                    <div class="face bottom" id="contact">
-                        <div class="page">
-                            <h3>Contact</h3>
-                            <article class="contact">
-                                <div class="portrait">
-                                    <img src="images/portrait.jpg" alt="portrait">
-                                </div>
-                                <div class="contactinfo">
-                                    <a href="mailto:millsandrew96@gmail.com" id="talk" class="btn btn-solid">let's
-                                        talk</a>
-                                    <a href="https://github.com/andyym6" class="btn btn-outline" target="_blank"
-                                        rel="noopener">github</a>
-                                    <a href="https://www.instagram.com/andrew.mills.designs?avpt=c3Vseno2etizbtVp"
-                                        class="btn btn-outline" target="_blank" rel="noopener">instagram</a>
-                                </div>
-                            </article>
-                        </div>
-                    </div>
-                </article>
+                </div>
             </section>
         </div>
     </section>
@@ -160,6 +275,7 @@
     </div>
     <script src="js/util.js"></script>
     <script src="js/slider.js"></script>
+    <script src="js/details.js"></script>
     <script type="module" src="js/shader.js"></script>
 </body>
 
